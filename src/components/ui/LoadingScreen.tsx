@@ -157,7 +157,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
           height="192"
           viewBox="0 0 192 192"
           fill="none"
-          className="w-[191px] h-[191px]"
+          className="md:w-[191px] md:h-[191px] w-[150px] h-[150px]"
         >
           <path
             d="M191.704 0H0L36.569 36.792C44.2651 44.535 54.7313 48.8889 65.6484 48.8889H141.63V124.943C141.63 135.817 145.949 146.246 153.638 153.935L191.704 192V0Z"
@@ -170,8 +170,8 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
           <path d="M54.2222 191.704V137.481H0L54.2222 191.704Z" fill="#9564F4" />
         </svg>
 
-        <div ref={counterWrapRef} className="absolute bottom-9 left-21">
-          <h4 className="font-normal text-[96px] leading-[100%] text-black font-bartie">
+        <div ref={counterWrapRef} className="absolute md:bottom-9 bottom-[10%] md:left-21 left-[10%]">
+          <h4 className="font-normal md:text-[96px] text-[40px] leading-[100%] text-black font-bartie">
             {progress}%
           </h4>
         </div>
